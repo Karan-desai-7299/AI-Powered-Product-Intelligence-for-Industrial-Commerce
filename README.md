@@ -2,11 +2,20 @@
 
 > **UniHack 2026 Submission** | AI-Powered Product Intelligence for Industrial Commerce
 
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Live%20Demo-000000?logo=vercel&logoColor=white)](https://ai-powered-product-intelligence-dun.vercel.app)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white)](https://github.com/Karan-desai-7299/AI-Powered-Product-Intelligence-for-Industrial-Commerce)
 [![React](https://img.shields.io/badge/React-18.x-61DAFB?logo=react)](https://reactjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript)](https://typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?logo=vite)](https://vitejs.dev)
 [![Express](https://img.shields.io/badge/Express-5.x-000000?logo=express)](https://expressjs.com)
 [![Groq AI](https://img.shields.io/badge/Groq-AI%20Engine-F55036)](https://groq.com)
+
+---
+
+## 🌐 Live Demo & Links
+
+- 🚀 **Live Vercel Application**: [https://ai-powered-product-intelligence-dun.vercel.app](https://ai-powered-product-intelligence-dun.vercel.app)
+- 🐙 **GitHub Repository**: [https://github.com/Karan-desai-7299/AI-Powered-Product-Intelligence-for-Industrial-Commerce](https://github.com/Karan-desai-7299/AI-Powered-Product-Intelligence-for-Industrial-Commerce)
 
 ---
 
@@ -40,6 +49,7 @@ Sparse Input  →  [AI Extraction]  →  [Physics Infill]  →  [HITL Validation
 | **Styling** | Tailwind CSS v4 + Google Inter | Clean white UI, colorful gradient buttons |
 | **Backend** | Node.js + Express 5 | REST API proxy for Groq AI |
 | **AI Engine** | Groq `openai/gpt-oss-120b` | Product intelligence extraction |
+| **Deployment** | Vercel | Production hosting with auto CI/CD |
 | **Charts** | Recharts | Catalog analytics visualization |
 | **Export** | Custom CSV/JSON generators | Unilog, Akeneo, ETIM BMEcat, Schema.org |
 
@@ -137,11 +147,12 @@ npm run dev
 
 Open **http://localhost:5175/** in your browser.
 
-### Build for Production
+### Deploy to Vercel
 
 ```bash
-npm run build
-# Built output in /dist — served automatically by Express (node server.js)
+# Install Vercel CLI & deploy
+npm i -g vercel
+vercel --prod
 ```
 
 ---
@@ -188,8 +199,9 @@ curl -X POST http://localhost:5000/api/extract \
 
 ```
 .
+├── vercel.json                         # Vercel deployment configuration
 ├── server.js                           # Express 5 REST API backend
-├── .env                                # GROQ_API_KEY configuration
+├── .env.example                        # Environment variables template
 ├── package.json
 ├── vite.config.ts
 ├── tailwind.config.js
